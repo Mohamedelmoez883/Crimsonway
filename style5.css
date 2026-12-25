@@ -1,0 +1,409 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+/*🔴 اللون الأساسي للبراند */
+    --primary: #B11226;
+
+/* 🔴 درجة أغمق للهوفر */
+    --primary-hover: #8C0E1F;
+    --secondary-hover: #e39e9e96;
+    --third-hover: rgb(255, 224, 224);
+
+/* ⚪ خلفية الموقع الأساسية */
+    --bg: #FFFFFF;
+
+/* ⚪ خلفية العناصر / الكروت */
+    --card-bg: #FFFFFF;
+
+/* ⚫ لون النص الأساسي */
+    --text: #111111;
+
+/* ⚫ نص ثانوي (وصف صغير مثلاً) */
+    --text-muted: #6B7280;
+
+/* 🔴 لون البوردر الأساسي */
+    --border: #B11226;
+
+/* 🌫️ ظل العناصر */
+--shadow: 0px 15px 30px rgba(0,0,0,0.15);
+}
+
+
+.dark {
+
+    --bg: #353434;
+    --card-bg: #413d3d;          /* خلفية الموقع */
+
+    --text: #FFFFFF;        /* النص الأساسي */
+    --text-muted: #AAAAAA;  /* النص الثانوي */
+
+    --shadow: 0px 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+
+body {
+    background-color: var(--bg);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    height: 1050px;
+}
+
+
+/* <!--navbar start--> */
+.navbar {
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: var(--bg);
+    /* box-shadow: var(--shadow); */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 9999;
+}
+.left-part-nav {
+    display: flex;
+    align-items: center;
+}
+.left-part-nav .logo {
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--primary);
+    cursor: pointer;
+}
+.left-part-nav h1 {
+    font-weight: 570;
+    color: var(--text);
+    cursor: pointer;
+}
+.left-part-nav h1:hover {
+    color: var(--primary);
+
+border-radius: 6px;
+padding: 8px;}
+.left-part-nav a {
+    text-decoration: none;
+}
+.mid-part-nav input {
+    width: 650px;
+    border-radius: 8px;
+    border: none;
+    padding: 15px;
+    color: var(--text);
+    background-color: #dc0c0c3d;
+    box-shadow:
+    5px 5px 60px var(--primary),
+    -5px -5px 60px var(--secondary-hover);
+}
+.right-part-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* dark mode button */ 
+/* position*/
+.themeToggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+/* hiding checkbox*/
+.themeToggleInput {
+    display: none;
+}
+
+
+.icon {
+    width: 45px;
+    height: 45px;
+    stroke: var(--text);
+    fill: var(--text);
+}
+
+/* the sun*/
+.sun {
+    transition: 0.5s;
+}
+
+/* sun light*/
+.rays line {
+    stroke: var(--text);
+    stroke-width: 2;
+    transition: 0.5s;
+}
+
+/* the moon*/
+.moon {
+    fill: var(--text);
+    opacity: 0;
+    transform: scale(0);
+    transform-origin: center;
+    transition: 0.5s;
+}
+
+
+.themeToggleInput:checked + .icon .sun {
+    transform: scale(0);
+}
+
+.themeToggleInput:checked + .icon .rays line {
+    opacity: 0;
+}
+
+.themeToggleInput:checked + .icon .moon {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.part a{
+    text-decoration: none;
+    display: flex;
+    color: var(--text);
+    margin: 0 30px;
+    cursor: pointer;
+}
+.part a:hover{
+    color: var(--primary);
+}
+.part i {
+    font-size: 23px;
+}
+.part h1 {
+    font-size: 18px;
+    margin: 0 5px;
+}
+.profile {
+    background-color: var(--primary-hover);
+    width: 75%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 7px;
+    border-radius: 17px;
+}
+.profile a:hover {
+    color: rgb(59, 46, 46);
+}
+
+
+/* Drop down menu*/
+.part .profile {
+    position: relative;   
+    cursor: pointer;
+    box-shadow: var(--shadow);
+}
+
+.profile-menu {
+    position: absolute;
+    top: 55px;   
+    right: 0;
+    width: 220px;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    display: none;   /* to make it disappear*/
+    z-index: 1000;
+}
+.profile-menu i {
+    font-size: 18px;
+    margin-right: 4px;
+}
+.profile-menu a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 8px 0;
+}
+
+.profile-menu a:hover {
+    background: #f3f3f3;
+    border-radius: 15px;
+}
+
+.logout {
+    color: red;
+}
+
+/* when it opens*/
+.profile-menu.active {
+    display: block;
+}
+    /* <!--navbar end--> */
+
+/* <!-------------main section start-----------------> */
+.title {
+    margin-top: 40px;
+    margin-left: 60px;
+}
+.title h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+.title p {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+}
+/* <!--cards-->*/
+.cards-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-top: 40px;
+}
+.donor-card{
+    width:360px;
+    background:var(--card-bg);
+    padding:20px;
+    border-radius:12px;
+    box-shadow:var(--shadow);
+    position:relative;
+    transition:all ease .4s;
+}
+.donor-card h3 {
+    color: var(--text);
+}
+.donor-card.hide {
+    opacity: 0;
+    transform: scale(0.9);
+    pointer-events: none;
+}
+.donor-card:hover{
+    transform:translateY(-5px);
+}
+
+.blood-type{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:#c40000;
+    color:white;
+    padding:5px 10px;
+    border-radius:6px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+.donor-card h3{
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+.email{
+    color:var(--text-muted);
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.info{
+    font-size:14px;
+    color:var(--text-muted);
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    margin-bottom:20px;
+}
+
+.contact-btn{
+    width:100%;
+    padding:10px;
+    background:#c40000;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.contact-btn:hover{
+    background:var(--primary-hover);
+}
+
+.footer {
+    margin: 40px 0 0 0;
+}
+.footer h3 {
+    text-align: center;
+    margin: 20px;
+}
+
+/* <!----------------main section End------------------> */
+
+
+/* -------------MediaQ----------------- */
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .mid-part-nav input {
+        width: 100%;
+    }
+
+    .right-part-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .part a {
+        margin: 10px;
+    }
+
+    .title {
+        margin: 20px;
+    }
+
+    .title h1 {
+        font-size: 28px;
+    }
+
+    .title p {
+        font-size: 16px;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .donor-card {
+        width: 90%;
+    }
+
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .mid-part-nav input {
+        width: 400px;
+    }
+
+    .donor-card {
+        width: 45%;
+    }
+
+}

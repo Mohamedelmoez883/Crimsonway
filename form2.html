@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style3.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Crimsonway</title>
+</head>
+<body>
+    <!--navbar start-->
+        <nav class="navbar">
+            <div class="left-side-nav">
+                <div class="logo">
+                    <i class="fa-solid fa-circle-dot"></i>
+                </div>
+                <a href="index.html"><h1>Crimsonway</h1></a>
+            </div>
+            <div class="right-side-nav">
+                <!-- dark mode button --> 
+                <label for="themeToggle" class="themeToggle">
+    <input type="checkbox" id="themeToggle" class="themeToggleInput"/>
+
+    <svg viewBox="0 0 24 24" class="icon">
+        <!-- the sun-->
+        <circle class="sun" cx="12" cy="12" r="5"></circle>
+
+        <!-- sun light-->
+        <g class="rays">
+            <line x1="12" y1="1" x2="12" y2="4"></line>
+            <line x1="12" y1="20" x2="12" y2="23"></line>
+            <line x1="4.2" y1="4.2" x2="6.3" y2="6.3"></line>
+            <line x1="17.7" y1="17.7" x2="19.8" y2="19.8"></line>
+            <line x1="1" y1="12" x2="4" y2="12"></line>
+            <line x1="20" y1="12" x2="23" y2="12"></line>
+            <line x1="4.2" y1="19.8" x2="6.3" y2="17.7"></line>
+            <line x1="17.7" y1="6.3" x2="19.8" y2="4.2"></line>
+        </g>
+
+        <!-- the moon-->
+        <path class="moon" d="M21 12.5A8.5 8.5 0 1 1 11.5 3 7 7 0 0 0 21 12.5Z"></path>
+    </svg>
+</label>
+                <!--step back button-->
+                <a href="index.html" class="back-link">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Back</span>
+                </a>
+            </div>
+        </nav>
+        <!--navbar end-->
+<hr>
+        <!--start the Donor section-->
+        <div class="donor-section"> 
+            <div class="donor-information">
+                <form action="main.html">       <!--the link of the main page with th Donors-->
+                    <fieldset>
+                        <div class="first-part">
+                            <h1>Become a Donor</h1>
+                            <p>Join our community of life-savers. Your information will help us connect you with those in need.</p>
+                        </div>
+                        <div class="second-part">
+                            <label for="Full name">Full name</label>
+                            <br>
+                            <input class="information-type" type="text" required name="Full name" placeholder="Enter your full name">
+                            <br><br>
+                            <label for="Email">Email</label>
+                            <br>
+                            <input class="information-type" type="email" required name="Email" placeholder="Enter your Email">
+                            <br><br>
+                            <label for="Blood type">Blood type</label>
+                            <br>
+                            <select name="Blood type" id="Blood type">
+                                <option value=""> Select Blood type</option>
+                                <option value="">A+</option>
+                                <option value="">A-</option>
+                                <option value="">B+</option>
+                                <option value="">B-</option>
+                                <option value="">AB+</option>
+                                <option value="">AB-</option>
+                                <option value="">O+</option>
+                                <option value="">O-</option>
+                            </select>
+                            <br><br>
+                            <label for="governorate">Governorate</label>
+                            <br>
+                                <select id="governorate" name="governorate">
+                                    <option value="">Select a governorate</option>
+                                    <option value="Cairo">Cairo</option>
+                                    <option value="Giza">Giza</option>
+                                    <option value="Alexandria">Alexandria</option>
+                                    <option value="Dakahlia">Dakahlia</option>
+                                    <option value="Red Sea">Red Sea</option>
+                                    <option value="Beheira">Beheira</option>
+                                    <option value="Fayoum">Fayoum</option>
+                                    <option value="Gharbia">Gharbia</option>
+                                    <option value="Ismailia">Ismailia</option>
+                                    <option value="Menofia">Menofia</option>
+                                    <option value="Minya">Minya</option>
+                                    <option value="Qaliubiya">Qaliubiya</option>
+                                    <option value="New Valley">New Valley</option>
+                                    <option value="Suez">Suez</option>
+                                    <option value="Aswan">Aswan</option>
+                                    <option value="Assiut">Assiut</option>
+                                    <option value="Beni Suef">Beni Suef</option>
+                                    <option value="Port Said">Port Said</option>
+                                    <option value="Damietta">Damietta</option>
+                                    <option value="Sharkia">Sharkia</option>
+                                    <option value="South Sinai">South Sinai</option>
+                                    <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+                                    <option value="Matrouh">Matrouh</option>
+                                    <option value="Luxor">Luxor</option>
+                                    <option value="Qena">Qena</option>
+                                    <option value="North Sinai">North Sinai</option>
+                                    <option value="Sohag">Sohag</option>
+                                </select>
+                                <br><br>
+                                <label for="phone">Phone Number</label>
+                                <input class="information-type" type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" pattern="^01[0125]{1}[0-9]{8}$" maxlength="11" required/>
+                                <br><br><br><br>
+                                    <input class="submit-button" type="submit" value="Register as Donor">
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+        <!--End the main section-->
+
+        <script src="main.js"></script>
+        <script src="animations.js"></script>
+</body>
+</html>

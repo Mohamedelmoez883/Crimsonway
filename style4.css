@@ -1,0 +1,527 @@
+
+:root {
+/*🔴 اللون الأساسي للبراند */
+    --primary: #B11226;
+
+/* 🔴 درجة أغمق للهوفر */
+    --primary-hover: #8C0E1F;
+    --secondary-hover: #e39e9e96;
+    --third-hover: rgb(255, 224, 224);
+
+/* ⚪ خلفية الموقع الأساسية */
+    --bg: #FFFFFF;
+
+/* ⚪ خلفية العناصر / الكروت */
+    --card-bg: #FFFFFF;
+
+/* ⚫ لون النص الأساسي */
+    --text: #111111;
+
+/* ⚫ نص ثانوي (وصف صغير مثلاً) */
+    --text-muted: #6B7280;
+
+/* 🔴 لون البوردر الأساسي */
+    --border: #B11226;
+
+/* 🌫️ ظل العناصر */
+--shadow: 0px 15px 30px rgba(0,0,0,0.15);
+}
+
+
+.dark {
+
+    --bg: #353434;
+    --card-bg: #413d3d;          /* خلفية الموقع */
+
+    --text: #FFFFFF;        /* النص الأساسي */
+    --text-muted: #AAAAAA;  /* النص الثانوي */
+
+    --shadow: 0px 3px 15px rgba(255,255,255,0.8);
+}
+
+
+
+body {
+    background-color: var(--bg);
+    height: 1000px;
+}
+
+
+/* <!--navbar start--> */
+.navbar {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    margin-left: 26px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* width: 100%; */
+}
+.left-side-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left-side-nav .logo {
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--primary);
+    cursor: pointer;
+}
+.left-side-nav h1 {
+    font-weight: 570;
+    color: var(--text);
+    cursor: pointer;
+}
+.left-side-nav h1:hover {
+    color: var(--primary);
+}
+.left-side-nav a {
+    text-decoration: none;
+}
+
+.right-side-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* dark mode button */ 
+.theme-checkbox {
+    --toggle-size: 10px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 6.25em;
+    height: 3.125em;
+    background: -webkit-gradient(linear, left top, right top, color-stop(50%, #efefef), color-stop(50%, #2a2a2a)) no-repeat;
+    background: -o-linear-gradient(left, #efefef 50%, #2a2a2a 50%) no-repeat;
+    background: linear-gradient(to right, #efefef 50%, #2a2a2a 50%) no-repeat;
+    background-size: 205%;
+    background-position: 0;
+    -webkit-transition: 0.4s;
+    -o-transition: 0.4s;
+    transition: 0.4s;
+    border-radius: 99em;
+    margin-right: 50px;
+    margin-top: 0;
+    position: relative;
+    cursor: pointer;
+    font-size: var(--toggle-size);
+}
+
+.theme-checkbox::before {
+    content: "";
+    width: 2.25em;
+    height: 2.25em;
+    position: absolute;
+    top: 0.438em;
+    left: 0.438em;
+    background: -webkit-gradient(linear, left top, right top, color-stop(50%, #efefef), color-stop(50%, #2a2a2a)) no-repeat;
+    background: -o-linear-gradient(left, #efefef 50%, #2a2a2a 50%) no-repeat;
+    background: linear-gradient(to right, #efefef 50%, #2a2a2a 50%) no-repeat;
+    background-size: 205%;
+    background-position: 100%;
+    border-radius: 50%;
+    -webkit-transition: 0.4s;
+    -o-transition: 0.4s;
+    transition: 0.4s;
+}
+
+.theme-checkbox:checked::before {
+    left: calc(100% - 2.25em - 0.438em);
+    background-position: 0;
+}
+.right-side-nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+}
+.right-side-nav a span {
+    margin: 3px;
+    font-size: 19px;
+    font-weight: 570;
+    cursor: pointer;
+}
+.right-side-nav a i {
+font-size: 15px;
+    font-weight: 570;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+/* <!--navbar End--> */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #9297a12b;
+    margin-bottom: 32px;
+}
+
+/* <!--start the main section--> */
+.donor-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.donor-information form {
+    width: 670px;
+}
+.donor-information form fieldset {
+    height: 680px;
+    border: none;
+}
+.first-part h1 {
+    font-size: 42px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 740;
+    margin-bottom: 0;
+    color: var(--text);
+}
+.first-part p {
+    font-size: 20px;
+    color: var(--text-muted);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 37px;
+    color: var(--text-muted);
+}
+
+.donor-information form fieldset .information-type {
+    width: 650px;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    background-color: #838b9b12;
+    color: var(--text-muted);
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.donor-information form fieldset select {
+    width: 650px;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    background-color: #838b9b12;
+    color: var(--text-muted);
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.submit-button {
+    width: 650px;
+    height: 55px;
+    background-color: var(--primary);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    border: none;
+    border-radius: 12px;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+.submit-button:hover {
+    background-color: var(--primary-hover);
+}
+.donor-information form fieldset label {
+    margin: 6px;
+    color: var(--text);
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+}
+/* <!--End the main section--> */
+
+
+
+
+:root {
+/*🔴 اللون الأساسي للبراند */
+    --primary: #B11226;
+
+/* 🔴 درجة أغمق للهوفر */
+    --primary-hover: #8C0E1F;
+    --secondary-hover: #e39e9e96;
+    --third-hover: rgb(255, 224, 224);
+
+/* ⚪ خلفية الموقع الأساسية */
+    --bg: #FFFFFF;
+
+/* ⚪ خلفية العناصر / الكروت */
+    --card-bg: #FFFFFF;
+
+/* ⚫ لون النص الأساسي */
+    --text: #111111;
+
+/* ⚫ نص ثانوي (وصف صغير مثلاً) */
+    --text-muted: #6B7280;
+
+/* 🔴 لون البوردر الأساسي */
+    --border: #B11226;
+
+/* 🌫️ ظل العناصر */
+--shadow: 0px 15px 30px rgba(0,0,0,0.15);
+}
+
+
+.dark {
+
+    --bg: #353434;
+    --card-bg: #413d3d;          /* خلفية الموقع */
+
+    --text: #FFFFFF;        /* النص الأساسي */
+    --text-muted: #AAAAAA;  /* النص الثانوي */
+
+    --shadow: 0px 3px 15px rgb(0, 0, 0);
+}
+
+
+
+body {
+    background-color: var(--bg);
+    height: 1000px;
+}
+
+
+/* <!--navbar start--> */
+.navbar {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    margin-left: 26px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* width: 100%; */
+}
+.left-side-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left-side-nav .logo {
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--primary);
+    cursor: pointer;
+}
+.left-side-nav h1 {
+    font-weight: 570;
+    color: var(--text);
+    cursor: pointer;
+}
+.left-side-nav h1:hover {
+    color: var(--primary);
+}
+.left-side-nav a {
+    text-decoration: none;
+}
+
+.right-side-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* dark mode button */ 
+/* position*/
+.themeToggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+/* hiding checkbox*/
+.themeToggleInput {
+    display: none;
+}
+
+
+.icon {
+    width: 45px;
+    height: 45px;
+    stroke: var(--text);
+    fill: var(--text);
+}
+
+/* the sun*/
+.sun {
+    transition: 0.5s;
+}
+
+/* sun light*/
+.rays line {
+    stroke: var(--text);
+    stroke-width: 2;
+    transition: 0.5s;
+}
+
+/* the moon*/
+.moon {
+    fill: var(--text);
+    opacity: 0;
+    transform: scale(0);
+    transform-origin: center;
+    transition: 0.5s;
+}
+
+
+.themeToggleInput:checked + .icon .sun {
+    transform: scale(0);
+}
+
+.themeToggleInput:checked + .icon .rays line {
+    opacity: 0;
+}
+
+.themeToggleInput:checked + .icon .moon {
+    opacity: 1;
+    transform: scale(1);
+}
+.right-side-nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+}
+.right-side-nav a span {
+    margin: 3px;
+    font-size: 19px;
+    font-weight: 570;
+    cursor: pointer;
+}
+.right-side-nav a i {
+font-size: 15px;
+    font-weight: 570;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+/* <!--navbar End--> */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #9297a12b;
+    margin-bottom: 32px;
+}
+
+/* <!--start the main section--> */
+.donor-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.donor-information form {
+    width: 670px;
+}
+.donor-information form fieldset {
+    height: 680px;
+    border: none;
+}
+.first-part h1 {
+    font-size: 42px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 740;
+    margin-bottom: 0;
+    color: var(--text);
+}
+.first-part p {
+    font-size: 20px;
+    color: var(--text-muted);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 37px;
+    color: var(--text-muted);
+}
+
+.donor-information form fieldset .information-type {
+    width: 650px;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    background-color: #838b9b12;
+    color: var(--text-muted);
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.donor-information form fieldset select {
+    width: 650px;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    background-color: #838b9b12;
+    color: var(--text-muted);
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.submit-button {
+    width: 650px;
+    height: 55px;
+    background-color: var(--primary);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    border: none;
+    border-radius: 12px;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+.submit-button:hover {
+    background-color: var(--primary-hover);
+}
+.donor-information form fieldset label {
+    margin: 6px;
+    color: var(--text);
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+}
+/* <!--End the main section--> */
+
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        margin: 15px;
+    }
+
+    .right-side-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .theme-checkbox {
+        margin-right: 0;
+    }
+
+    .donor-information form {
+        width: 90%;
+    }
+
+    .donor-information form fieldset {
+        height: auto;
+    }
+
+    .donor-information form fieldset .information-type,
+    .donor-information form fieldset select,
+    .submit-button {
+        width: 100%;
+    }
+
+    .first-part h1 {
+        font-size: 28px;
+    }
+
+    .first-part p {
+        font-size: 16px;
+    }
+
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .donor-information form {
+        width: 400px;
+    }
+
+    .donor-information form fieldset .information-type,
+    .donor-information form fieldset select,
+    .submit-button {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,569 @@
+:root {
+/*🔴 اللون الأساسي للبراند */
+    --primary: #B11226;
+
+/* 🔴 درجة أغمق للهوفر */
+    --primary-hover: #8C0E1F;
+    --secondary-hover: #e39e9e96;
+    --third-hover: rgb(255, 224, 224);
+
+/* ⚪ خلفية الموقع الأساسية */
+    --bg: #FFFFFF;
+
+/* ⚪ خلفية العناصر / الكروت */
+    --card-bg: #FFFFFF;
+
+/* ⚫ لون النص الأساسي */
+    --text: #111111;
+
+/* ⚫ نص ثانوي (وصف صغير مثلاً) */
+    --text-muted: #6B7280;
+
+/* 🔴 لون البوردر الأساسي */
+    --border: #B11226;
+
+/* 🌫️ ظل العناصر */
+--shadow: 0px 15px 30px rgba(0,0,0,0.15);
+}
+
+
+.dark {
+
+    --bg: #353434;
+    --card-bg: #413d3d;          /* خلفية الموقع */
+
+    --text: #FFFFFF;        /* النص الأساسي */
+    --text-muted: #AAAAAA;  /* النص الثانوي */
+
+    --shadow: 0px 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+
+body {
+    background-color: var(--bg);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 15px 40px;
+    background: var(--bg);
+    /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.219); */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* position: sticky; */
+    top: 0;
+    left: 0;
+    /* width: 100%; */
+    height: 35px;
+    /* z-index: 9999; */
+}
+.left-part-nav {
+    display: flex;
+    align-items: center;
+}
+.left-part-nav .logo {
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--primary);
+    cursor: pointer;
+}
+.left-part-nav h1 {
+    font-weight: 570;
+    color: var(--text);
+    cursor: pointer;
+}
+.left-part-nav h1:hover {
+    color: var(--primary);
+
+border-radius: 6px;
+padding: 8px;}
+.left-part-nav a {
+    text-decoration: none;
+}
+.right-part-nav {
+    display: flex;
+    align-items: center;
+}
+
+.right-part-nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 19px;
+}
+.right-part-nav a:hover{
+    color: var(--text-muted);
+}
+.right-part-nav a i {
+    font-size: 15px;
+}
+    /* <!--navbar end--> */
+
+    /* <!--main section start--> */
+.title h1 {
+    text-align: center;
+    font-size: 55px;
+    margin-top: 80px;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+.title p {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: var(--text-muted);
+    font-weight: 400;
+    font-size: 23px;
+}
+
+
+
+.contact-parts {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* تنسيقات معلومات الاتصال */
+.contact-info {
+    max-width: 370px;
+    margin: 20px 25px 30px 120px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(#B11226 , #8f4751 );    
+    box-shadow: var(--shadow);  
+    border-radius: 15px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 15px;
+    border-radius: 12px;
+    transition:  all 0.2s ease;
+}
+
+.info-item:hover {
+    background-color: var(--primary-hover);
+}
+.info-item i {
+    font-size: 23px;
+    margin-right: 22px;
+    color: var(--text);
+    background-color: var(--secondary-hover);
+    padding: 7px;
+    border-radius: 7px;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: white;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.content {
+    flex: 1;
+}
+
+.label {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 5px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.value {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+/* تنسيقات ساعات العمل */
+.hours-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 15px;
+    margin-top: 5px;
+}
+
+.day {
+    color: var(--text);
+    font-weight: 500;
+}
+
+.time {
+    color: var(--text);
+    font-weight: 500;
+}
+
+.closed {
+    color: #dc3545;
+    font-weight: 600;
+}
+.quick-help {
+    width: 370px;
+    height: 200px;
+    margin: 20px 25px 30px 120px;
+    background-color: #aaaaaa1a;
+    box-shadow: var(--shadow);
+    border-radius: 15px;
+}
+.help-title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 6px;
+}
+.help-title i {
+    color: var(--primary);
+    margin-right: 5px;
+    font-size: 23px;
+}
+.help-title h3 {
+    font-size: 23px;
+    color: var(--text);
+}
+.quick-help p {
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 18px;
+    margin-top: 0;
+    margin-left: 6px;
+}
+.quick-help input {
+    width: 96%;
+    color: var(--text);
+    background-color: var(--primary);
+    box-shadow: var(--shadow);
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-left: 6px;
+}
+.quick-help input:hover {
+    background-color: var(--primary-hover);
+}
+
+
+
+/* تنسيقات نموذج الاتصال */
+.contact-form {
+    max-width: 600px;
+    margin: 140px 80px 25px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* تنسيقات العنوان */
+.form-header {
+    /* text-align: center; */
+    margin-bottom: 35px;
+}
+
+.form-title {
+    font-size: 32px;
+    color: var(--text);
+    margin-bottom: 12px;
+    font-weight: 600;
+    position: relative;
+    /* display: inline-block; */
+}
+
+/* .form-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border-radius: 2px;
+} */
+
+.form-subtitle {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 450px;
+    font-weight: 500;
+}
+
+/* تنسيقات النموذج */
+.form-fields {
+    background-color: var(--card-bg);  
+    border-radius: 20px;
+    padding: 30px;
+    margin-right: 200px;
+    box-shadow: var(--shadow);
+    width: 650px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.field-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.required {
+    color: #dc3545;
+    margin-right: 3px;
+}
+
+.field-input {
+    width: 100%;
+    padding: 12px 8px;
+    font-size: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    font-family: inherit;
+}
+
+.field-input:focus {
+    outline: none;
+    border-color: #f8f9ff;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.field-input::placeholder {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.field-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* تنسيقات ملاحظة الخصوصية */
+.privacy-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #667eea40;
+    padding: 16px;
+    border-radius: 12px;
+    margin: 30px 0;
+    border: 1px solid #667eea;
+}
+
+.privacy-note i{
+    font-size: 23px;
+    line-height: 2;
+    color: #667eea;
+}
+
+.privacy-text {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+}
+
+/* تنسيقات زر الإرسال */
+.submit-btn {
+    width: 100%;
+    padding: 16px 24px;
+    background: linear-gradient(#B11226 , #8f4751 ); 
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.btn-icon {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.submit-btn:hover .btn-icon {
+    transform: translateX(5px);
+}
+
+/* تنسيقات للشاشات الصغيرة */
+@media (max-width: 480px) {
+    .form-fields {
+        padding: 20px;
+    }
+
+    .form-title {
+        font-size: 26px;
+    }
+
+    .form-subtitle {
+        font-size: 14px;
+        padding: 0 15px;
+    }
+
+    .privacy-note {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+.questions h1 {
+    font-size: 32px;
+    text-align: center;
+    margin: 40px 0;
+    color: var(--text);
+}
+.faq-section {
+    padding: 60px 20px;
+    background-color: var(--bg);
+}
+
+.faq-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+}
+
+.faq-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+
+.faq-box:hover {
+    transform: translateY(-5px);
+}
+
+.faq-box h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.faq-box p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+hr {
+    background-color: #7f7e7e18;
+    height: 0.5px;
+}
+.copy-rights {
+    color: var(--text);
+    text-align: center;
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+        height: auto;
+    }
+
+    .theme-checkbox {
+        margin-right: 0;
+    }
+
+    .title h1 {
+        font-size: 32px;
+    }
+
+    .title p {
+        font-size: 16px;
+    }
+
+    .contact-parts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info,
+    .quick-help {
+        margin: 20px;
+        width: 90%;
+    }
+
+    .contact-form {
+        margin: 20px;
+        width: 90%;
+    }
+
+    .form-fields {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .contact-parts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-form {
+        margin: 40px;
+    }
+
+    .form-fields {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr;
+    }
+
+}

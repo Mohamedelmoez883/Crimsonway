@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style5.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Crimsonway</title>
+</head>
+<body>
+        <!--navbar start-->
+        <nav class="navbar">
+            <div class="left-part-nav">
+                <div class="logo">
+                    <i class="fa-solid fa-circle-dot"></i>
+                </div>
+                <a href="index.html"><h1>Crimsonway</h1></a>
+            </div>
+            <div class="mid-part-nav">
+              <input type="search" placeholder="search by name,Blood type or location....">
+            </div>
+            <div class="right-part-nav">
+              <div class="part">
+                <a href="mainhospital.html">
+                  <i class="fa-regular fa-hospital"></i>
+                  <h1>hospitals</h1>
+                </a>
+              </div>
+              <div class="part">
+                <a href="contact.html">
+                  <i class="fa-regular fa-envelope"></i>
+                  <h1>contact</h1>
+                </a>
+              </div>
+              <div class="part">
+                <div class="profile">
+                  <a href="#">
+                  <i class="fa-regular fa-circle-user"></i>
+                  <h1>profile</h1>
+                </a>
+                <div class="profile-menu" id="profileMenu">
+                  <p>Signed in as<br><strong>mohmedelmoez@gmail.com</strong></p>
+                      <hr>
+                      <a href="profile.html">
+                        <i class="fa-regular fa-circle-user"></i>
+                        My Profile
+                      </a>
+                      <a href="form1.html" class="logout">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        Sign Out
+                      </a>
+                </div>
+</div>
+                </div>
+              </div>
+            </div>
+          </nav>
+          <!--navbar end-->
+          
+          <!--main section start-->
+          <div class="title">
+            <div class="right-side-title">
+              <h1>Registered Donors</h1>
+            <p>Browse and connect with blood donors in your area. Total donors: 9</p>
+            </div>
+            <div class="left-side-title">
+              <!-- dark mode button --> 
+            <label for="themeToggle" class="themeToggle">
+    <input type="checkbox" id="themeToggle" class="themeToggleInput"/>
+
+    <svg viewBox="0 0 24 24" class="icon">
+        <!-- the sun-->
+        <circle class="sun" cx="12" cy="12" r="5"></circle>
+
+        <!-- sun light-->
+        <g class="rays">
+            <line x1="12" y1="1" x2="12" y2="4"></line>
+            <line x1="12" y1="20" x2="12" y2="23"></line>
+            <line x1="4.2" y1="4.2" x2="6.3" y2="6.3"></line>
+            <line x1="17.7" y1="17.7" x2="19.8" y2="19.8"></line>
+            <line x1="1" y1="12" x2="4" y2="12"></line>
+            <line x1="20" y1="12" x2="23" y2="12"></line>
+            <line x1="4.2" y1="19.8" x2="6.3" y2="17.7"></line>
+            <line x1="17.7" y1="6.3" x2="19.8" y2="4.2"></line>
+        </g>
+
+        <!-- the moon-->
+        <path class="moon" d="M21 12.5A8.5 8.5 0 1 1 11.5 3 7 7 0 0 0 21 12.5Z"></path>
+    </svg>
+</label>
+            </div>
+        </div>
+
+        <!--cards-->
+        <!--first part line-->
+        <div class="cards-container">
+        
+            <!--first card-->
+            <div class="donor-card">
+              <div class="blood-type">B-</div>
+        
+                <h3>Osama mahmoud</h3>
+                <p class="email">Osamamahmoud@gmail.com</p>
+        
+            <div class="info">
+              <span>📍 Giza</span>
+              <span>Last donation: 1/15/2024</span>
+            </div>
+        
+            <button class="contact-btn"
+              onclick="goToDonor('Osama Mahmoud', 'osamamahmoud@gmail.com', 'Giza', 'B-', '01012345678')">
+              Contact Donor
+            </button>
+                
+            </div>
+        
+            <!--second card-->
+            <div class="donor-card">
+              <div class="blood-type">O-</div>
+        
+                <h3>Boody mohamed</h3>
+                <p class="email">Boody3abbas@gmail.com</p>
+        
+            <div class="info">
+              <span>📍 Qena</span>
+              <span>Last donation: 2/22/2024</span>
+            </div>
+        
+            <button class="contact-btn"
+              onclick="goToDonor('Boody mohamed', 'Boody3abbas@gmail.com', 'Qena', 'O-', '01146653678')">
+              Contact Donor
+            </button>
+                
+            </div>
+        
+            <!--third card-->
+            <div class="donor-card">
+              <div class="blood-type">AB-</div>
+        
+                <h3>Ahmed magdy</h3>
+                <p class="email">Ahmed.magdy@gmail.com</p>
+        
+            <div class="info">
+              <span>📍 Qena</span>
+              <span>Last donation: 6/15/2024</span>
+            </div>
+        
+            <button class="contact-btn"
+              onclick="goToDonor('Ahmed magdy', 'Ahmed.magdy@gmail.com', 'Qena', 'AB-', '01287665678')">
+              Contact Donor
+            </button>
+            </div>
+          </div>
+
+        <!--seconf part line-->
+<div class="cards-container">
+
+    <!--fourth card-->
+    <div class="donor-card">
+      <div class="blood-type">A+</div>
+
+        <h3>Moaz ali</h3>
+        <p class="email">moazali@gmail.com</p>
+
+    <div class="info">
+      <span>📍 Menia</span>
+      <span>Last donation: 6/15/2024</span>
+    </div>
+
+    <button class="contact-btn"
+                  onclick="goToDonor('Moaz ali','moazali@gmail.com','Menia','A+','01012666678')">
+                  Contact Donor
+            </button>
+        
+    </div>
+
+    <!--fifth card-->
+    <div class="donor-card">
+      <div class="blood-type">AB+</div>
+
+        <h3>Ahmed mostafa</h3>
+        <p class="email">ahmedmostafa@gmail.com</p>
+
+    <div class="info">
+      <span>📍 Qena</span>
+      <span>Last donation: 5/25/2024</span>
+    </div>
+
+    <button class="contact-btn"
+                  onclick="goToDonor('Ahmed mostafa','ahmedmostafa@gmail.com','Qena','AB+','01556745678')">
+                  Contact Donor
+            </button>
+        
+    </div>
+
+    <!--six card-->
+    <div class="donor-card">
+      <div class="blood-type">B+</div>
+
+        <h3>Menna mohamed</h3>
+        <p class="email">mennamohamed6@gmail.com</p>
+
+    <div class="info">
+      <span>📍 Alexandria</span>
+      <span>Last donation: 7/15/2024</span>
+    </div>
+
+    <button class="contact-btn"
+                  onclick="goToDonor('Menna mohamed','mennamohamed6@gmail.com','Alexandria','B+','01113236789')">
+                  Contact Donor
+            </button>
+    </div>
+  </div>
+
+    
+
+    <!--third part line-->
+<div class="cards-container">
+
+    <!--seven card-->
+    <div class="donor-card">
+      <div class="blood-type">O+</div>
+
+        <h3>Hazem Ahmed</h3>
+        <p class="email">Hazemahmed@gmail.com</p>
+
+    <div class="info">
+      <span>📍 Qena</span>
+      <span>Last donation: 7/28/2024</span>
+    </div>
+
+    <button class="contact-btn"
+                  onclick="goToDonor('Hazem Ahmed','Hazemahmed@gmail.com','Qena','O+','01142749818')">
+                  Contact Donor
+            </button>
+        
+    </div>
+
+    <!--eight card-->
+    <div class="donor-card">
+      <div class="blood-type">AB-</div>
+
+        <h3>Yaser osama</h3>
+        <p class="email">Yasserosama@gmail.com</p>
+
+    <div class="info">
+      <span>📍 Luxor</span>
+      <span>Last donation: 1/19/2025</span>
+    </div>
+
+    <button class="contact-btn"
+                  onclick="goToDonor('Yaser osama','Yasserosama@gmail.com','Luxor','AB-','0155435678')">
+                  Contact Donor
+            </button>
+        
+    </div>
+
+    <!--ninth card-->
+    <div class="donor-card">
+      <div class="blood-type">A-</div>
+
+        <h3>Eman ali</h3>
+        <p class="email">Emanali5@gmail.com</p>
+
+    <div class="info">
+      <span>📍Luxor</span>
+      <span>Last donation: 1/15/2024</span>
+    </div>
+
+    <button class="contact-btn"
+                  onclick="goToDonor('Eman ali','Emanali5@gmail.com','Luxor','A-','01134265678')">
+                  Contact Donor
+            </button>
+    </div>
+  </div>
+  <div class="footer">
+        <hr>
+        <h3 class="copy-rights">© 2026 CrimsonWay. All rights reserved. Saving lives, one donation at a time.</h3>
+
+    </div>
+        <!--main section End-->
+
+        <script src="main.js"></script>
+        <script src="animations.js"></script>
+</body>
+</html>

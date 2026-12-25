@@ -1,0 +1,306 @@
+/* ============================================================
+   CrimsonWay — animations.css
+   أضف هذا الملف في كل صفحة HTML بعد كل ملفات الـ CSS الأخرى:
+   <link rel="stylesheet" href="animations.css">
+   ============================================================ */
+
+/* ────────────────────────────────────────────
+   1. LOADING SCREEN
+──────────────────────────────────────────── */
+#cw-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: #0d0000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+#cw-loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* الشعار داخل اللودر */
+#cw-loader .loader-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  animation: loaderBrandIn 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+#cw-loader .loader-dot {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ff4d6d, #B11226);
+  box-shadow: 0 0 30px #B1122688, 0 0 60px #B1122644;
+  animation: loaderPulse 1.4s ease-in-out infinite;
+}
+
+#cw-loader .loader-title {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+/* شريط التقدم */
+#cw-loader .loader-bar-wrap {
+  width: 220px;
+  height: 3px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+#cw-loader .loader-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #B11226, #ff6b6b);
+  border-radius: 99px;
+  animation: loaderBarFill 1.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  box-shadow: 0 0 12px #B11226;
+}
+
+/* نص صغير */
+#cw-loader .loader-tagline {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  animation: loaderBrandIn 1s 0.3s both;
+}
+
+/* قطرة دم متحركة */
+#cw-loader .loader-drop {
+  position: absolute;
+  bottom: 60px;
+  display: flex;
+  gap: 10px;
+}
+
+#cw-loader .loader-drop span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #B11226;
+  animation: loaderDots 1.2s ease-in-out infinite;
+}
+
+#cw-loader .loader-drop span:nth-child(2) { animation-delay: 0.2s; }
+#cw-loader .loader-drop span:nth-child(3) { animation-delay: 0.4s; }
+
+/* ────────────────────────────────────────────
+   2. KEYFRAMES — LOADER
+──────────────────────────────────────────── */
+@keyframes loaderBrandIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes loaderPulse {
+  0%, 100% { transform: scale(1);    box-shadow: 0 0 30px #B1122688, 0 0 60px #B1122644; }
+  50%       { transform: scale(1.15); box-shadow: 0 0 45px #B11226bb, 0 0 90px #B1122666; }
+}
+
+@keyframes loaderBarFill {
+  0%   { width: 0%; }
+  30%  { width: 35%; }
+  60%  { width: 70%; }
+  85%  { width: 90%; }
+  100% { width: 100%; }
+}
+
+@keyframes loaderDots {
+  0%, 100% { transform: translateY(0);   opacity: 0.4; }
+  50%       { transform: translateY(-8px); opacity: 1; }
+}
+
+/* ────────────────────────────────────────────
+   3. PAGE ENTRY — محتوى الصفحة يظهر بعد اللودر
+──────────────────────────────────────────── */
+body.cw-loading > *:not(#cw-loader) {
+  opacity: 0;
+}
+
+body.cw-ready > *:not(#cw-loader) {
+  animation: cwPageIn 0.7s ease both;
+}
+
+@keyframes cwPageIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ────────────────────────────────────────────
+   4. SCROLL REVEAL — عناصر تظهر عند التمرير
+──────────────────────────────────────────── */
+.cw-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.cw-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* تأخير cascade للبطاقات */
+.cw-reveal:nth-child(2) { transition-delay: 0.1s; }
+.cw-reveal:nth-child(3) { transition-delay: 0.2s; }
+.cw-reveal:nth-child(4) { transition-delay: 0.3s; }
+.cw-reveal:nth-child(5) { transition-delay: 0.4s; }
+
+/* ────────────────────────────────────────────
+   5. NAVBAR ENTRANCE
+──────────────────────────────────────────── */
+.navbar {
+  animation: navbarSlideDown 0.6s cubic-bezier(0.34, 1.4, 0.64, 1) both;
+  animation-delay: 0.1s;
+}
+
+@keyframes navbarSlideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ────────────────────────────────────────────
+   6. HERO TITLE (index.html)
+──────────────────────────────────────────── */
+.main-page .title h1 {
+  animation: heroTitleIn 0.9s cubic-bezier(0.34, 1.3, 0.64, 1) 0.3s both;
+}
+
+.main-page .title p {
+  animation: heroTitleIn 0.9s ease 0.5s both;
+}
+
+.main-page .buttons {
+  animation: heroTitleIn 0.9s ease 0.7s both;
+}
+
+@keyframes heroTitleIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ────────────────────────────────────────────
+   7. DONOR CARDS — hover glow تحسين
+──────────────────────────────────────────── */
+.donor-card {
+  transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1),
+              box-shadow 0.35s ease !important;
+}
+
+.donor-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 20px 45px rgba(177, 18, 38, 0.2) !important;
+}
+
+/* ────────────────────────────────────────────
+   8. HOSPITAL CARDS
+──────────────────────────────────────────── */
+.hospital-card {
+  transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1),
+              box-shadow 0.35s ease;
+}
+
+.hospital-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(177, 18, 38, 0.2) !important;
+}
+
+/* ────────────────────────────────────────────
+   9. FAQ BOXES
+──────────────────────────────────────────── */
+.faq-box {
+  transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1),
+              box-shadow 0.35s ease !important;
+}
+
+.faq-box:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 16px 40px rgba(177, 18, 38, 0.15) !important;
+}
+
+/* ────────────────────────────────────────────
+   10. BUTTONS — micro bounce
+──────────────────────────────────────────── */
+.donor-button,
+.request-button {
+  transition: transform 0.3s cubic-bezier(0.34, 1.5, 0.64, 1),
+              background-color 0.25s ease,
+              box-shadow 0.25s ease !important;
+}
+
+.donor-button:hover,
+.request-button:hover {
+  transform: translateY(-6px) scale(1.02) !important;
+}
+
+.contact-btn,
+.call-btn,
+.send-btn,
+.submit-btn,
+.outline-btn,
+.submit-button {
+  transition: transform 0.25s cubic-bezier(0.34, 1.5, 0.64, 1),
+              background-color 0.25s ease !important;
+}
+
+.contact-btn:hover,
+.call-btn:hover,
+.send-btn:hover,
+.submit-btn:hover,
+.outline-btn:hover {
+  transform: translateY(-2px) scale(1.02) !important;
+}
+
+/* ────────────────────────────────────────────
+   11. FORM FIELDS — focus glow
+──────────────────────────────────────────── */
+.field-input:focus,
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus,
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 3px rgba(177, 18, 38, 0.15) !important;
+  border-color: #B11226 !important;
+  outline: none;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+/* ────────────────────────────────────────────
+   12. LOGO PULSE على الهوفر
+──────────────────────────────────────────── */
+.logo i {
+  transition: transform 0.3s cubic-bezier(0.34, 1.6, 0.64, 1),
+              color 0.25s ease;
+  display: inline-block;
+}
+
+.logo i:hover {
+  transform: scale(1.25) rotate(15deg);
+}
+
+/* ────────────────────────────────────────────
+   13. INFO ITEMS في صفحة Contact
+──────────────────────────────────────────── */
+.info-item {
+  transition: transform 0.3s ease, background-color 0.3s ease !important;
+}
+
+.info-item:hover {
+  transform: translateX(6px) !important;
+}

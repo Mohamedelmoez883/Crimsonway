@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Crimsonway</title>
+</head>
+<body>
+
+    <div class="parent-container">
+        <!--navbar start-->     
+        <nav class="navbar">
+            <div class="left-side-nav">
+                <div class="logo">
+                    <i class="fa-solid fa-circle-dot"></i>
+                </div>
+                <h1>Crimsonway</h1>
+            </div>
+            <div class="right-side-nav">
+                <!-- dark mode button --> 
+<label for="themeToggle" class="themeToggle">
+    <input type="checkbox" id="themeToggle" class="themeToggleInput"/>
+
+    <svg viewBox="0 0 24 24" class="icon">
+        <!-- the sun-->
+        <circle class="sun" cx="12" cy="12" r="5"></circle>
+
+        <!-- sun light-->
+        <g class="rays">
+            <line x1="12" y1="1" x2="12" y2="4"></line>
+            <line x1="12" y1="20" x2="12" y2="23"></line>
+            <line x1="4.2" y1="4.2" x2="6.3" y2="6.3"></line>
+            <line x1="17.7" y1="17.7" x2="19.8" y2="19.8"></line>
+            <line x1="1" y1="12" x2="4" y2="12"></line>
+            <line x1="20" y1="12" x2="23" y2="12"></line>
+            <line x1="4.2" y1="19.8" x2="6.3" y2="17.7"></line>
+            <line x1="17.7" y1="6.3" x2="19.8" y2="4.2"></line>
+        </g>
+
+        <!-- the moon-->
+        <path class="moon" d="M21 12.5A8.5 8.5 0 1 1 11.5 3 7 7 0 0 0 21 12.5Z"></path>
+    </svg>
+</label>
+
+                <!--sign in button-->
+                <a href="form1.html">
+                <button>
+                    <span>sign In</span>
+                </button>
+                </a>
+            </div>
+        </nav>
+        <!--navbar end-->
+
+        <!--start main page-->
+
+<div>
+        <div class="main-page">
+            <div class="title">
+                <h1>
+                    Choose your path
+                </h1>
+                <p>
+                    <span>Every single drop can save a life</span>
+                    <br>
+                    Are you a blood donor or in need of a donor?
+                </p>
+            </div>
+            <div class="buttons">
+                <!--first button-->
+                <div class="donor">
+                    <a href="form2.html">                         <!--the linkkkkkkkkkkkkkkkkkkk-->
+                        <button class="donor-button">
+                        <i class="fa-regular fa-circle-dot"></i>
+                        <br>
+                        <br>
+                        <span class="head">Become a Donor</span>
+                        <br>
+                        <br>
+                        <span class="foot">Be a Life-saver</span>
+                    </button>
+                    </a>
+                </div>
+                <!--second button-->
+                <div class="requester">
+                    <a href="form3.html">                         <!--the linkkkkkkkkkkkkkkkkkkk-->
+                        <button class="request-button">
+                        <i class="fa-regular fa-circle-dot"></i>
+                        <br>
+                        <br>
+                        <span class="head">Request Blood</span>
+                        <br>
+                        <br>
+                        <span class="foot">Find donor in your area</span>
+                    </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!--end main page-->
+    </div>
+
+    <script src="main.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>
